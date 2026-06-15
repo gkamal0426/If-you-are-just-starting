@@ -8,16 +8,16 @@ It demonstrates how to structure a trading application with modular components f
 ## 📂 Project Structure
 
 - **order_entry/**  
-  Handles order placement and validation (`order_entry_check.py`, `executor.py`).
+  Handles order placement and validation .
 
 - **order_manager/**  
-  Manages active orders, reporting, and utilities (`handler.py`, `reports.py`, `utils.py`).
+  Manages active orders, reporting, and utilities .
 
 - **strikes_selector/**  
-  Logic for selecting strikes and strategies (`selector.py`, `strategies.py`).
+  Logic for selecting strikes and strategies.
 
 - **trade_manager/**  
-  Core trade management, heartbeat monitoring, notifications, and supervision (`core.py`, `heartbeat.py`, `inform.py`, `supervisor.py`, `utils.py`).
+  Core trade management, heartbeat monitoring, notifications, and supervision .
 
 ---
 
